@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload PDF for Translation</title>
+</head>
+<body>
+    <h1>Upload a Spanish PDF to Translate into English</h1>
+    <form action="/" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".pdf" required><br><br>
+
+        <label for="in_lang">Input Language Code (e.g., es):</label>
+        <input type="text" name="in_lang" value="es" required><br><br>
+
+        <label for="out_lang">Output Language Code (e.g., en):</label>
+        <input type="text" name="out_lang" value="en" required><br><br>
+
+        <button type="submit">Translate</button>
+    </form>
+</body>
+</html>
